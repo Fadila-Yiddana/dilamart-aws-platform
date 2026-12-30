@@ -6,3 +6,6 @@
 crash.log
 .env
 *.pem
+
+__pycache__/
+*.pyc
