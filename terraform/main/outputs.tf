@@ -5,3 +5,7 @@ output "vpc_id" {
 output "az_ids" {
   value = slice(data.aws_availability_zones.available.zone_ids, 0, 2)
 }
+
+output "db_secret_arn" {
+  value = try(aws_db_instance.main[0].master_user_secret[0].secret_arn, null)
+}
